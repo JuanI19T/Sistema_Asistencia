@@ -1,0 +1,554 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SistemaAsistencia.Controlador.AlumnoController">
+    <Position X="36" Y="3.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAICAIAAAAAQAACBAIAAAAQAAAAAAAAAAIAA=</HashCode>
+      <FileName>Controlador\AlumnoController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.DictadoController">
+    <Position X="53.5" Y="5.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAGACAAAAAJAAAAAAAACBBAAAAAQAAACAAAAQCgAA=</HashCode>
+      <FileName>Controlador\DictadoController.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="dictadoDAO" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.EspecialidadController">
+    <Position X="42.75" Y="6.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAIAAgCAAAACBAAAIAAAAAAASAAAAAAMA=</HashCode>
+      <FileName>Controlador\EspecialidadController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.InscripcionController">
+    <Position X="50" Y="14.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAQQAAAAAEAAAAAAAAAAAAAQA=</HashCode>
+      <FileName>Controlador\InscripcionController.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="inscripcionDAO" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.MateriaController">
+    <Position X="39.5" Y="18" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAKAAAAAABIAAAAgAAACBAAAAABQAAAAAAAAIAAAA=</HashCode>
+      <FileName>Controlador\MateriaController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.PreceptorController">
+    <Position X="50" Y="17" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AEAACAAAAAAAIAAAAIAAACBAAAAAAAAABgEAAAAABAA=</HashCode>
+      <FileName>Controlador\PreceptorController.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="preceptorDAO" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.ProfesorController">
+    <Position X="36" Y="19.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAIAggAAEAACBAAAAAASAIAAAAAAAAAAA=</HashCode>
+      <FileName>Controlador\ProfesorController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.UsuarioController">
+    <Position X="50" Y="21.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAIAABIAAACGAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Controlador\UsuarioController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Conexion.ConexionBD">
+    <Position X="53.5" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Conexion\conexionBD.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Conexion.ConexionMongo">
+    <Position X="32.75" Y="6.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAhAAAAAAAAAAIAAAAAAAAAAAAAEAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Conexion\ConexionMongo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Conexion.Credenciales">
+    <Position X="36" Y="7.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAIAAAAAAAAEAAAAAAAgAAAAAAEAAAAAAAAAAAACA=</HashCode>
+      <FileName>Modelo\Conexion\Credenciales.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.AlumnoDAO">
+    <Position X="39.5" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAQAAAAMAgAGAAAACBAAAAAAAAAABAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\AlumnoDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.Dependencia">
+    <Position X="46.5" Y="7" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\Dependencia.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.DictadoDAO">
+    <Position X="32.75" Y="8.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAABCACQAAAAMAgACAAAACBAAAAAAAAAABEAAAAAAAI=</HashCode>
+      <FileName>Modelo\DAO\DictadoDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.EspecialidadDAO">
+    <Position X="46.5" Y="9.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAQAAAgMAAgCAAAACBAAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\EspecialidadDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.InscripcionDAO">
+    <Position X="53.5" Y="14.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAQAEAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\InscripcionDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.MateriaDAO">
+    <Position X="42.75" Y="17.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAQAAAAMAgACAAAACBAAAAAAAQAABAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\MateriaDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.PreceptorDAO">
+    <Position X="53.5" Y="17" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAQAAAAMAgACAAAACBAAAAAAAAAABAAAAAAAAg=</HashCode>
+      <FileName>Modelo\DAO\PreceptorDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.ProfesorDAO">
+    <Position X="39.5" Y="21.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>ABAACAAQAAAAMAgACAAAACBAAAAAAAAAABAAAAAAAAA=</HashCode>
+      <FileName>Modelo\DAO\ProfesorDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.UsuarioDAO">
+    <Position X="53.5" Y="22.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAQAAYJAEgACAKgAiCIAAACAAAAAAAQAAAQAUA=</HashCode>
+      <FileName>Modelo\DAO\UsuarioDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Alumno">
+    <Position X="32.75" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>wAgAAAAAQAAAAAAAAAAAAAAAAACAAIAgAAAAAAAQAAA=</HashCode>
+      <FileName>Modelo\Entidades\Alumno.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Asistencia">
+    <Position X="42.75" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Asistencia.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Dictado">
+    <Position X="50" Y="6.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAAEAAAAEAAAgAABCDAgBABAgQAAgIAAgAAAAgCA=</HashCode>
+      <FileName>Modelo\Entidades\Dictado.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Especialidad">
+    <Position X="39.5" Y="11.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAACEAAABAAAAAgAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Especialidad.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Inscripcion">
+    <Position X="46.5" Y="12.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAACAAAEAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Inscripcion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Materia">
+    <Position X="36" Y="16.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAAAAAAAhAAACEBAAAAAAAAgAAAgAAAAgAA=</HashCode>
+      <FileName>Modelo\Entidades\Materia.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Preceptor">
+    <Position X="46.5" Y="15" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAABAAAAAIAAACABABAAAAAQIAgAAEAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Preceptor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Profesor">
+    <Position X="32.75" Y="19.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAAAAAAABARAAAACAAAhIAAAAAAAAIA=</HashCode>
+      <FileName>Modelo\Entidades\Profesor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Rol">
+    <Position X="50" Y="20.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Rol.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.Entidades.Usuario">
+    <Position X="46.5" Y="21.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAIAAAAAAAAAAAAAAgAgAIAAAAAAAAA=</HashCode>
+      <FileName>Modelo\Entidades\Usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Program">
+    <Position X="42.75" Y="21" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Properties.Resources">
+    <Position X="46.5" Y="18.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAFEAAAAQAAAAAAAAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Properties.Settings">
+    <Position X="36" Y="23.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAIAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.CargaVista">
+    <Position X="46.5" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAIAAAAAAAIAAAABAAAQAABAAAIAAAAAAIgAAAA=</HashCode>
+      <FileName>Utilidades\CargaVista.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.CicloHelper">
+    <Position X="50" Y="3.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAEAAAAAAAAAAAABAAAAAAAAAAAAACAABAAAAAE=</HashCode>
+      <FileName>Utilidades\CicloHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.DatosException">
+    <Position X="42.75" Y="5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\DatosException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Ejecutor">
+    <Position X="36" Y="10.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\Ejecutor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.EstadoActivoHelper">
+    <Position X="50" Y="11.5" Width="2.5" />
+    <AssociationLine Name="TextoActivar" Type="System.String" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="52" Y="13.18" />
+        <Point X="52" Y="13.359" />
+        <Point X="56.904" Y="13.359" Type="JumpStart" />
+        <Point X="57.07" Y="13.359" Type="JumpEnd" />
+        <Point X="57.091" Y="13.359" />
+        <Point X="57.091" Y="14.856" />
+        <Point X="58.75" Y="14.856" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="TextoDesactivar" Type="System.String" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="50.375" Y="13.18" />
+        <Point X="50.375" Y="13.708" />
+        <Point X="56.862" Y="13.708" />
+        <Point X="56.862" Y="16.525" />
+        <Point X="58.75" Y="16.525" />
+      </Path>
+    </AssociationLine>
+    <AssociationLine Name="TextoNeutro" Type="System.String" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="51.25" Y="13.18" />
+        <Point X="51.25" Y="13.567" />
+        <Point X="56.987" Y="13.567" />
+        <Point X="56.987" Y="11.02" />
+        <Point X="57.885" Y="11.02" Type="JumpStart" />
+        <Point X="58.052" Y="11.02" Type="JumpEnd" />
+        <Point X="58.75" Y="11.02" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAJCAAAAAAACAAAAQAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\EstadoActivoHelper.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="TextoActivar" />
+      <Field Name="TextoDesactivar" />
+      <Field Name="TextoNeutro" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Logger">
+    <Position X="32.75" Y="16.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>UAAAAAAAAABAAQAAAAAAAAAAAAAAAAAAAAAAAEAAAAA=</HashCode>
+      <FileName>Utilidades\Logger.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.SeguridadAcceso">
+    <Position X="53.5" Y="20.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAAAAABAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Utilidades\SeguridadAcceso.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Sesion">
+    <Position X="32.75" Y="22.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAESAACAAABAAACAAAAAAAAAAAgAAAIACACIAAAAA=</HashCode>
+      <FileName>Utilidades\Sesion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.TelefonoHelper">
+    <Position X="39.5" Y="25.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACQAAgCAAgEAgAAAAQAQAAAAAAAAAAIA=</HashCode>
+      <FileName>Utilidades\TelefonoHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Tema">
+    <Position X="42.75" Y="22.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAACwRAABAAAAAAAAAAAAgAAAQgAAAAAAAAAgAEBQAA=</HashCode>
+      <FileName>Utilidades\Tema.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Alumnos.FrmAlumnos">
+    <Position X="19.25" Y="3.75" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="15.531" Y="1" />
+        <Point X="15.531" Y="0.428" />
+        <Point X="20.375" Y="0.428" />
+        <Point X="20.375" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTEAAgQGGIAqABQAICCBAESTCABFqEkkHQYMoIBDIA=</HashCode>
+      <FileName>Vista\Alumnos\FrmAlumnos.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.CtrlTelefono">
+    <Position X="39.5" Y="7.25" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAAAAAAAADAAAgAAACQQAAAAAhAAAAA=</HashCode>
+      <FileName>Vista\Comun\CtrlTelefono.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.FrmBaseHijo">
+    <Position X="13.75" Y="1" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAACAAABIAAAAABQAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Vista\Comun\FrmBaseHijo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.FrmConfirmarEliminar">
+    <Position X="53.5" Y="10.25" Width="2.5" />
+    <AssociationLine Name="btnCancelar" Type="System.Windows.Forms.Button" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="56" Y="11.285" />
+        <Point X="56.875" Y="11.285" />
+        <Point X="56.875" Y="8" />
+        <Point X="57.25" Y="8" />
+      </Path>
+    </AssociationLine>
+    <TypeIdentifier>
+      <HashCode>gAAAAAKAAAIAAIAAAAAAAAAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Vista\Comun\FrmConfirmarEliminar.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="btnCancelar" />
+      <Field Name="btnDarDeBaja" />
+      <Field Name="btnEliminarDefinitiva" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Dictados.FrmDictados">
+    <Position X="0.5" Y="3.75" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="14.688" Y="1" />
+        <Point X="14.688" Y="0.18" />
+        <Point X="1.625" Y="0.18" />
+        <Point X="1.625" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitMqLBCiA=</HashCode>
+      <FileName>Vista\Dictados\FrmDictados.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Especialidades.FrmEspecialidades">
+    <Position X="3.5" Y="3.75" Width="2.75" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="14.406" Y="1" />
+        <Point X="14.406" Y="0.282" />
+        <Point X="4.875" Y="0.282" />
+        <Point X="4.875" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>giTAAAgEgGIACAAABJCSAAEyDCgAAKEggEEIKoABCAA=</HashCode>
+      <FileName>Vista\Especialidades\FrmEspecialidades.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Inscripcion.FrmInscripcion">
+    <Position X="10.25" Y="3.75" Width="3.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="13.844" Y="1" />
+        <Point X="13.844" Y="0.595" />
+        <Point X="11.875" Y="0.595" />
+        <Point X="11.875" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>gyjCAQAUUOYFSGgiIAvFKkgihTyLI4IKy0EMUAEdPWI=</HashCode>
+      <FileName>Vista\Inscripcion\FrmInscripcion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Login.FrmLogin">
+    <Position X="36" Y="12" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAwAAAAAACAABAAAAACAAAgCAAAACEAKAAAEAABAAAA=</HashCode>
+      <FileName>Vista\Login\FrmLogin.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Materias.FrmMaterias">
+    <Position X="22.25" Y="3.75" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="15.25" Y="1" />
+        <Point X="15.25" Y="0.273" />
+        <Point X="23.375" Y="0.273" />
+        <Point X="23.375" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IiXogAgUEmZACAAAgIGDAAESjCAAgKEgyHeoM4BBDAA=</HashCode>
+      <FileName>Vista\Materias\FrmMaterias.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Preceptores.FrmPreceptores">
+    <Position X="25" Y="3.75" Width="2.5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="14.969" Y="1" />
+        <Point X="14.969" Y="0.171" />
+        <Point X="26.25" Y="0.171" />
+        <Point X="26.25" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTAgAgTGGIACAAQAIGDBAkSjCABBKEkkHQYMgABCII=</HashCode>
+      <FileName>Vista\Preceptores\FrmPreceptores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.PrimerUsuario.FrmPrimerUsuario">
+    <Position X="39.5" Y="13.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAwAAAAAACAABAAAAACAAAACAQAgAEAKAAQAAAAAAAQ=</HashCode>
+      <FileName>Vista\PrimerUsuario\FrmPrimerUsuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Principal.FrmInicio">
+    <Position X="32.75" Y="13" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAiAAAAQAgACAAAACAQAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Vista\Principal\FrmInicio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Principal.FrmPrincipal">
+    <Position X="42.75" Y="10.75" Width="2.5" />
+    <NestedTypes>
+      <Class Name="SistemaAsistencia.Vista.Principal.FrmPrincipal.OpcionMenu" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Vista\Principal\FrmPrincipal.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAEgAAgACQAIAAIAACQAggCAQAKAYAEAAgACAAAgEA=</HashCode>
+      <FileName>Vista\Principal\FrmPrincipal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Profesores.FrmProfesores">
+    <Position X="7" Y="3.75" Width="2.5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="14.125" Y="1" />
+        <Point X="14.125" Y="0.442" />
+        <Point X="8.25" Y="0.442" />
+        <Point X="8.25" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IkTAAAgQWGIAKAAQAIGCBAUSjCABBKEkkHwYMgoBCEA=</HashCode>
+      <FileName>Vista\Profesores\FrmProfesores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Usuarios.FrmUsuarios">
+    <Position X="16.25" Y="3.75" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="15.812" Y="1" />
+        <Point X="15.812" Y="0.595" />
+        <Point X="17.609" Y="0.595" />
+        <Point X="17.609" Y="3.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AgzAAAgQAmYICAAAJAXCQAESjDAAAOEogHAIMgDBCAA=</HashCode>
+      <FileName>Vista\Usuarios\FrmUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.String">
+    <Position X="58.75" Y="9" Width="2.5" />
+    <TypeIdentifier />
+    <Lollipop Orientation="Right" Position="0.1" />
+  </Class>
+  <Class Name="System.Windows.Forms.Button">
+    <Position X="57.25" Y="3.75" Width="2.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Enum Name="SistemaAsistencia.Vista.Comun.ResultadoEliminacion">
+    <Position X="32.75" Y="2" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAACAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Vista\Comun\FrmConfirmarEliminar.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
