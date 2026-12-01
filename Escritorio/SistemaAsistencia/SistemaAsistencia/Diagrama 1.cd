@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SistemaAsistencia.Vista.Alumnos.FrmAlumnos">
+    <Position X="22" Y="4" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="18.281" Y="1.25" />
+        <Point X="18.281" Y="0.678" />
+        <Point X="23.125" Y="0.678" />
+        <Point X="23.125" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTEAAgQGGIAqABQAICCBAESTCABFqEkkHQYMoIBDIA=</HashCode>
+      <FileName>Vista\Alumnos\FrmAlumnos.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.FrmBaseHijo">
+    <Position X="16.5" Y="1.25" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAACAAABIAAAAABQAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Vista\Comun\FrmBaseHijo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Dictados.FrmDictados">
+    <Position X="3.25" Y="4" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="17.438" Y="1.25" />
+        <Point X="17.438" Y="0.43" />
+        <Point X="4.375" Y="0.43" />
+        <Point X="4.375" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitMqLBCiA=</HashCode>
+      <FileName>Vista\Dictados\FrmDictados.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Especialidades.FrmEspecialidades">
+    <Position X="6.25" Y="4" Width="2.75" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="17.156" Y="1.25" />
+        <Point X="17.156" Y="0.532" />
+        <Point X="7.625" Y="0.532" />
+        <Point X="7.625" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>giTAAAgEgGIACAAABJCSAAEyDCgAAKEggEEIKoABCAA=</HashCode>
+      <FileName>Vista\Especialidades\FrmEspecialidades.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Inscripcion.FrmInscripcion">
+    <Position X="13" Y="4" Width="3.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="16.594" Y="1.25" />
+        <Point X="16.594" Y="0.845" />
+        <Point X="14.625" Y="0.845" />
+        <Point X="14.625" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>gyjCAQAUUOYFSGgiIAvFKkgihTyLI4IKy0EMUAEdPWI=</HashCode>
+      <FileName>Vista\Inscripcion\FrmInscripcion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Materias.FrmMaterias">
+    <Position X="25" Y="4" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="18" Y="1.25" />
+        <Point X="18" Y="0.523" />
+        <Point X="26.125" Y="0.523" />
+        <Point X="26.125" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IiXogAgUEmZACAAAgIGDAAESjCAAgKEgyHeoM4BBDAA=</HashCode>
+      <FileName>Vista\Materias\FrmMaterias.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Preceptores.FrmPreceptores">
+    <Position X="27.75" Y="4" Width="2.5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="17.719" Y="1.25" />
+        <Point X="17.719" Y="0.421" />
+        <Point X="29" Y="0.421" />
+        <Point X="29" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTAgAgTGGIACAAQAIGDBAkSjCABBKEkkHQYMgABCII=</HashCode>
+      <FileName>Vista\Preceptores\FrmPreceptores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Profesores.FrmProfesores">
+    <Position X="9.75" Y="4" Width="2.5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="16.875" Y="1.25" />
+        <Point X="16.875" Y="0.692" />
+        <Point X="11" Y="0.692" />
+        <Point X="11" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IkTAAAgQWGIAKAAQAIGCBAUSjCABBKEkkHwYMgoBCEA=</HashCode>
+      <FileName>Vista\Profesores\FrmProfesores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Usuarios.FrmUsuarios">
+    <Position X="19" Y="4" Width="2.25" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="18.562" Y="1.25" />
+        <Point X="18.562" Y="0.845" />
+        <Point X="20.359" Y="0.845" />
+        <Point X="20.359" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AgzAAAgQAmYICAAAJAXCQAESjDAAAOEogHAIMgDBCAA=</HashCode>
+      <FileName>Vista\Usuarios\FrmUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

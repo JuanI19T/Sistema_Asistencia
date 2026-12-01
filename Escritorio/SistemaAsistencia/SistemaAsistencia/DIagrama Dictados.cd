@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SistemaAsistencia.Vista.Dictados.FrmDictados">
+    <Position X="7.5" Y="9.25" Width="2.25" />
+    <Compartments>
+      <Compartment Name="Properties" Collapsed="true" />
+    </Compartments>
+    <TypeIdentifier>
+      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitMqLBCiA=</HashCode>
+      <FileName>Vista\Dictados\FrmDictados.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="components" />
+      <Field Name="cacheDictados" />
+      <Field Name="dictadoController" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="System.Collections.Generic.List&lt;T&gt;">
+    <Position X="11.75" Y="9.25" Width="1.5" />
+    <NestedTypes>
+      <Struct Name="System.Collections.Generic.List&lt;T&gt;.Enumerator" Collapsed="true">
+        <TypeIdentifier />
+        <Lollipop Position="0.2" />
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier />
+    <Lollipop Orientation="Left" Position="0.27" />
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.DictadoController">
+    <Position X="3.25" Y="9.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAGACAAAAAJAAAAAAAACBBAAAAAQAAACAAAAQCgAA=</HashCode>
+      <FileName>Controlador\DictadoController.cs</FileName>
+    </TypeIdentifier>
+    <ShowAsAssociation>
+      <Field Name="dictadoDAO" />
+    </ShowAsAssociation>
+  </Class>
+  <Class Name="SistemaAsistencia.Modelo.DAO.DictadoDAO">
+    <Position X="4" Y="14.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABCACQAAAAMAgACAAAACBAAAAAAAAAABEAAAAAAAI=</HashCode>
+      <FileName>Modelo\DAO\DictadoDAO.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="System.ComponentModel.IContainer">
+    <Position X="7.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier />
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
