@@ -8,12 +8,12 @@
     </TypeIdentifier>
     <ShowAsAssociation>
       <Field Name="usuarioController" />
-      <Field Name="txtEditPassword" />
-      <Field Name="txtEditUsuario" />
-      <Field Name="txtPassword" />
-      <Field Name="txtUsuario" />
-      <Field Name="components" />
       <Field Name="cacheUsuarios" />
+      <Field Name="components" />
+      <Field Name="txtUsuario" />
+      <Field Name="txtPassword" />
+      <Field Name="txtEditUsuario" />
+      <Field Name="txtEditPassword" />
     </ShowAsAssociation>
   </Class>
   <Class Name="SistemaAsistencia.Controlador.UsuarioController">

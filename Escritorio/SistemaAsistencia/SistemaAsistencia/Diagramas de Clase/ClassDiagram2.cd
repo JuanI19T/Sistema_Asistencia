@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="SistemaAsistencia.Controlador.MateriaController">
+    <Position X="15.25" Y="2" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAKAAAAAABIAAAAgAAACBAAAAABQAAAAAAAAIAAAA=</HashCode>
+      <FileName>Controlador\MateriaController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.ProfesorController">
+    <Position X="5.5" Y="2" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAIAggAAEAACBAAAAAASAIAAAAAAAAAAA=</HashCode>
+      <FileName>Controlador\ProfesorController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.UsuarioController">
+    <Position X="15" Y="6" Width="4.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAAAAIAABIAAACGAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Controlador\UsuarioController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.InscripcionController">
+    <Position X="10" Y="6" Width="4.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAQQAAAAAEAAAAAAAAAAAAAQA=</HashCode>
+      <FileName>Controlador\InscripcionController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.AlumnoController">
+    <Position X="0.5" Y="2" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAICAIAAAAAQAACBAIAAAAQAAAAAAAAAAIAA=</HashCode>
+      <FileName>Controlador\AlumnoController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.PreceptorController">
+    <Position X="10.25" Y="2" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AEAACAAAAAAAIAAAAIAAACBAAAAAAAAABgEAAAAABAA=</HashCode>
+      <FileName>Controlador\PreceptorController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.EspecialidadController">
+    <Position X="0.5" Y="6" Width="4.25" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAIAAgCAAAACBAAAIAAAAAAASAAAAAAMA=</HashCode>
+      <FileName>Controlador\EspecialidadController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Controlador.DictadoController">
+    <Position X="5.25" Y="6" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAQAGACAAAAAJAAAAAAAACBBAAAAAQAAACAAAAQCgAA=</HashCode>
+      <FileName>Controlador\DictadoController.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

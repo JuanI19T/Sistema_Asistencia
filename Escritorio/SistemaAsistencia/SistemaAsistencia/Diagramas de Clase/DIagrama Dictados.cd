@@ -6,25 +6,13 @@
       <Compartment Name="Properties" Collapsed="true" />
     </Compartments>
     <TypeIdentifier>
-      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitMqLBCiA=</HashCode>
+      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitM6LBCiA=</HashCode>
       <FileName>Vista\Dictados\FrmDictados.cs</FileName>
     </TypeIdentifier>
     <ShowAsAssociation>
-      <Field Name="components" />
-      <Field Name="cacheDictados" />
       <Field Name="dictadoController" />
+      <Field Name="components" />
     </ShowAsAssociation>
-  </Class>
-  <Class Name="System.Collections.Generic.List&lt;T&gt;">
-    <Position X="11.75" Y="9.25" Width="1.5" />
-    <NestedTypes>
-      <Struct Name="System.Collections.Generic.List&lt;T&gt;.Enumerator" Collapsed="true">
-        <TypeIdentifier />
-        <Lollipop Position="0.2" />
-      </Struct>
-    </NestedTypes>
-    <TypeIdentifier />
-    <Lollipop Orientation="Left" Position="0.27" />
   </Class>
   <Class Name="SistemaAsistencia.Controlador.DictadoController">
     <Position X="3.25" Y="9.5" Width="2.75" />
@@ -42,6 +30,17 @@
       <HashCode>AAABCACQAAAAMAgACAAAACBAAAAAAAAAABEAAAAAAAI=</HashCode>
       <FileName>Modelo\DAO\DictadoDAO.cs</FileName>
     </TypeIdentifier>
+  </Class>
+  <Class Name="System.Collections.Generic.List&lt;T&gt;">
+    <Position X="11.75" Y="9.25" Width="1.5" />
+    <NestedTypes>
+      <Struct Name="System.Collections.Generic.List&lt;T&gt;.Enumerator" Collapsed="true">
+        <TypeIdentifier />
+        <Lollipop Position="0.2" />
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier />
+    <Lollipop Orientation="Left" Position="0.27" />
   </Class>
   <Interface Name="System.ComponentModel.IContainer">
     <Position X="7.5" Y="6.5" Width="1.5" />

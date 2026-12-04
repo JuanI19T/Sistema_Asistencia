@@ -344,10 +344,13 @@
     <EmbeddedResource Include="Vista\Materias\FrmMaterias.resx">
       <DependentUpon>FrmMaterias.cs</DependentUpon>
     </EmbeddedResource>
-    <None Include="ClassDiagram1.cd" />
-    <None Include="DIagrama Dictados.cd" />
-    <None Include="Diagrama Usuarios.cd" />
-    <None Include="Diagrama 1.cd" />
+    <None Include="Diagramas de Clase\ClassDiagram1.cd" />
+    <None Include="Diagramas de Clase\ClassDiagram2.cd" />
+    <None Include="Diagramas de Clase\Terminados\Clases de Utilidades.cd" />
+    <None Include="Diagramas de Clase\DIagrama Dictados.cd" />
+    <None Include="Diagramas de Clase\Diagrama Usuarios.cd" />
+    <None Include="Diagramas de Clase\Terminados\Clases de la Capa Vista.cd" />
+    <None Include="Diagramas de Clase\Terminados\Clases de Acceso a Datos y Conexión .cd" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

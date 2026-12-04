@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="SistemaAsistencia.Utilidades.Logger">
+    <Position X="21.75" Y="5.75" Width="3.75" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="29.562" Y="3.142" />
+        <Point X="29.562" Y="5.222" />
+        <Point X="23.625" Y="5.222" />
+        <Point X="23.625" Y="5.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>UAAAAAAAAABAAQAAAAAAAAAAAAAAAAAAAAAAAEAAAAA=</HashCode>
+      <FileName>Utilidades\Logger.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Sesion">
+    <Position X="15.5" Y="10.25" Width="3.25" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="28.688" Y="3.142" />
+        <Point X="28.688" Y="3.734" />
+        <Point X="16.688" Y="3.734" />
+        <Point X="16.688" Y="10.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAESAACAAABAAACAAAAAAAAAAAgAAAIACACIAAAAA=</HashCode>
+      <FileName>Utilidades\Sesion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.SeguridadAcceso">
+    <Position X="18.75" Y="5.75" Width="2.5" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="29.25" Y="3.142" />
+        <Point X="29.25" Y="4.87" />
+        <Point X="20" Y="4.87" />
+        <Point X="20" Y="5.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACAAAAAABAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Utilidades\SeguridadAcceso.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Ejecutor">
+    <Position X="17" Y="8.25" Width="3.5" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="28.938" Y="3.142" />
+        <Point X="28.938" Y="4.516" />
+        <Point X="17.5" Y="4.516" />
+        <Point X="17.5" Y="8.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\Ejecutor.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.DatosException">
+    <Position X="28.25" Y="12" Width="3.25" />
+    <InheritanceLine Type="System.Exception" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="29.938" Y="10.949" />
+        <Point X="29.938" Y="12" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\DatosException.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.CargaVista">
+    <Position X="33" Y="10" Width="10.25" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="31" Y="3.142" />
+        <Point X="31" Y="4.843" />
+        <Point X="39.188" Y="4.843" />
+        <Point X="39.188" Y="10" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>gAAAAAIAAAAAAAIAAAABAAAQAABAAAIAAAAAAIgAAAA=</HashCode>
+      <FileName>Utilidades\CargaVista.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.CicloHelper">
+    <Position X="21.25" Y="8.25" Width="5" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="29.875" Y="3.142" />
+        <Point X="29.875" Y="5.437" />
+        <Point X="25.812" Y="5.437" />
+        <Point X="25.812" Y="8.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAEAAAEAAAAAAAAAAAABAAAAAAAAAAAAACAABAAAAAE=</HashCode>
+      <FileName>Utilidades\CicloHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.EstadoActivoHelper">
+    <Position X="19.25" Y="11" Width="7.75" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="30.188" Y="3.142" />
+        <Point X="30.188" Y="5.688" />
+        <Point X="26.688" Y="5.688" />
+        <Point X="26.688" Y="11" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAJCAAAAAAACAAAAQAAAgAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Utilidades\EstadoActivoHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.TelefonoHelper">
+    <Position X="33" Y="6.25" Width="5.25" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="30.75" Y="3.142" />
+        <Point X="30.75" Y="5.18" />
+        <Point X="35.625" Y="5.18" />
+        <Point X="35.625" Y="6.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAACQAAgCAAgEAgAAAAQAQAAAAAAAAAAIA=</HashCode>
+      <FileName>Utilidades\TelefonoHelper.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Utilidades.Tema">
+    <Position X="39.5" Y="5.75" Width="3.25" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="31.25" Y="3.142" />
+        <Point X="31.25" Y="4.625" />
+        <Point X="41.125" Y="4.625" />
+        <Point X="41.125" Y="5.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAACwRAABAAAAAAAAAAAAgAAAQgAAAAAAAAAgAEBQAA=</HashCode>
+      <FileName>Utilidades\Tema.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Program">
+    <Position X="39.75" Y="3.25" Width="2.5" />
+    <InheritanceLine Type="System.Object" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="31.5" Y="3.142" />
+        <Point X="31.5" Y="3.812" />
+        <Point X="39.75" Y="3.812" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Exception">
+    <Position X="27.75" Y="6.25" Width="4.5" />
+    <InheritanceLine Type="System.Object" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="30.5" Y="3.142" />
+        <Point X="30.5" Y="6.25" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier />
+    <Lollipop Orientation="Left" Position="0.1" />
+  </Class>
+  <Class Name="System.Object">
+    <Position X="28.5" Y="0.5" Width="3.25" />
+    <TypeIdentifier />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

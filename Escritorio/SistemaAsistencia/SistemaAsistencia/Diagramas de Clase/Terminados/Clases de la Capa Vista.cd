@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="SistemaAsistencia.Vista.Alumnos.FrmAlumnos">
+    <Position X="37" Y="4" Width="4.75" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="29.614" Y="1.25" />
+        <Point X="29.614" Y="0.678" />
+        <Point X="39.375" Y="0.678" />
+        <Point X="39.375" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTEAAgQGGIAqABQAICCBAESTCABFqEkkHQYMoIBDIA=</HashCode>
+      <FileName>Vista\Alumnos\FrmAlumnos.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.FrmBaseHijo">
+    <Position X="26.25" Y="1.25" Width="4.25" />
+    <InheritanceLine Type="MaterialSkin.Controls.MaterialForm" FixedToPoint="true">
+      <Path>
+        <Point X="28.25" Y="5.25" />
+        <Point X="28.25" Y="3.829" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAQAAACAAABIAAAAABQAAIAAAAAAAAAAAA=</HashCode>
+      <FileName>Vista\Comun\FrmBaseHijo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Dictados.FrmDictados">
+    <Position X="0.5" Y="4" Width="6" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="28.022" Y="1.25" />
+        <Point X="28.022" Y="0.43" />
+        <Point X="3.5" Y="0.43" />
+        <Point X="3.5" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>Ai3onLlcyPaBKAgiMNmD0AEy3iAsRKMgzXitM6LBCiA=</HashCode>
+      <FileName>Vista\Dictados\FrmDictados.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Especialidades.FrmEspecialidades">
+    <Position X="7.5" Y="4" Width="6" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="27.489" Y="1.25" />
+        <Point X="27.489" Y="0.532" />
+        <Point X="10.5" Y="0.532" />
+        <Point X="10.5" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>giTAAAgEgGIACAAABJCSAAEyDCgAAKEggEEIKoABCAA=</HashCode>
+      <FileName>Vista\Especialidades\FrmEspecialidades.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Inscripcion.FrmInscripcion">
+    <Position X="20.5" Y="4" Width="5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="26.428" Y="1.25" />
+        <Point X="26.428" Y="0.845" />
+        <Point X="23" Y="0.845" />
+        <Point X="23" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>gyjCAQAUUOYFSGgiIAvFKkgihTyLI4IKy0EMUAEdPWI=</HashCode>
+      <FileName>Vista\Inscripcion\FrmInscripcion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Materias.FrmMaterias">
+    <Position X="42.75" Y="4" Width="4.75" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="29.083" Y="1.25" />
+        <Point X="29.083" Y="0.523" />
+        <Point X="45.125" Y="0.523" />
+        <Point X="45.125" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IiXogAgUEmZACAAAgIGDAAESjCAAgKEgyHeoM4BBDAA=</HashCode>
+      <FileName>Vista\Materias\FrmMaterias.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Preceptores.FrmPreceptores">
+    <Position X="48.5" Y="4" Width="5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="28.553" Y="1.25" />
+        <Point X="28.553" Y="0.421" />
+        <Point X="51" Y="0.421" />
+        <Point X="51" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IgTAgAgTGGIACAAQAIGDBAkSjCABBKEkkHQYMgABCII=</HashCode>
+      <FileName>Vista\Preceptores\FrmPreceptores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Profesores.FrmProfesores">
+    <Position X="14.5" Y="4" Width="5" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="26.958" Y="1.25" />
+        <Point X="26.958" Y="0.699" />
+        <Point X="17" Y="0.699" />
+        <Point X="17" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>IkTAAAgQWGIAKAAQAIGCBAUSjCABBKEkkHwYMgoBCEA=</HashCode>
+      <FileName>Vista\Profesores\FrmProfesores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Usuarios.FrmUsuarios">
+    <Position X="31.25" Y="4" Width="4.75" />
+    <InheritanceLine Type="SistemaAsistencia.Vista.Comun.FrmBaseHijo" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="30.145" Y="1.25" />
+        <Point X="30.145" Y="0.845" />
+        <Point X="34.119" Y="0.845" />
+        <Point X="34.119" Y="4" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AgzAAAgQAmYICAAAJAXCQAESjDAAAOEogHAIMgDBCAA=</HashCode>
+      <FileName>Vista\Usuarios\FrmUsuarios.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.FrmConfirmarEliminar">
+    <Position X="42" Y="37.5" Width="5.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAKAAAIAAIAAAAAAAAAAAAAAAAAAAAAAAAAIAAA=</HashCode>
+      <FileName>Vista\Comun\FrmConfirmarEliminar.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Windows.Forms.Form">
+    <Position X="44.5" Y="19.75" Width="5.75" />
+    <Compartments>
+      <Compartment Name="Properties" Collapsed="true" />
+      <Compartment Name="Events" Collapsed="true" />
+    </Compartments>
+    <NestedTypes>
+      <Class Name="System.Windows.Forms.Form.ControlCollection">
+        <TypeIdentifier />
+      </Class>
+    </NestedTypes>
+    <InheritanceLine Type="System.Windows.Forms.ContainerControl" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="41.188" Y="27.25" />
+        <Point X="41.188" Y="25.875" />
+        <Point X="44.5" Y="25.875" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier />
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Principal.FrmInicio">
+    <Position X="48.25" Y="37.5" Width="3.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAiAAAAQAgACAAAACAQAIAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Vista\Principal\FrmInicio.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Principal.FrmPrincipal">
+    <Position X="26.75" Y="19.75" Width="4.75" />
+    <NestedTypes>
+      <Class Name="SistemaAsistencia.Vista.Principal.FrmPrincipal.OpcionMenu" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Vista\Principal\FrmPrincipal.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <InheritanceLine Type="MaterialSkin.Controls.MaterialForm" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="27.5" Y="12.771" />
+        <Point X="27.5" Y="18.598" />
+        <Point X="27.5" Y="18.598" />
+        <Point X="27.5" Y="19.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAEgAAgACQAIAAIAACQAggCAQAKAYAEAAgACAAAgEA=</HashCode>
+      <FileName>Vista\Principal\FrmPrincipal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MaterialSkin.Controls.MaterialForm">
+    <Position X="26.5" Y="5.25" Width="3.5" />
+    <NestedTypes>
+      <Enum Name="MaterialSkin.Controls.MaterialForm.FormStyles" Collapsed="true">
+        <TypeIdentifier />
+      </Enum>
+    </NestedTypes>
+    <InheritanceLine Type="System.Windows.Forms.Form" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="47.438" Y="19.75" />
+        <Point X="47.438" Y="18.858" />
+        <Point X="28.938" Y="18.858" />
+        <Point X="28.938" Y="12.771" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Comun.CtrlTelefono">
+    <Position X="27.75" Y="28.5" Width="3.25" />
+    <InheritanceLine Type="System.Windows.Forms.UserControl" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="34.812" Y="27.5" />
+        <Point X="34.812" Y="27.125" />
+        <Point X="29.438" Y="27.125" />
+        <Point X="29.438" Y="28.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAEAAAAAAAAAADAAAgAAACQQAAAAAhAAAAA=</HashCode>
+      <FileName>Vista\Comun\CtrlTelefono.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.Login.FrmLogin">
+    <Position X="32.5" Y="19.75" Width="4.5" />
+    <InheritanceLine Type="MaterialSkin.Controls.MaterialForm" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="28" Y="12.771" />
+        <Point X="28" Y="19.5" />
+        <Point X="34.75" Y="19.5" />
+        <Point X="34.75" Y="19.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAwAAAAAACAABAAAAACAAAgCAAAACEAKAAAEAABAAAA=</HashCode>
+      <FileName>Vista\Login\FrmLogin.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="System.Windows.Forms.UserControl">
+    <Position X="32.5" Y="27.5" Width="4.5" />
+    <InheritanceLine Type="System.Windows.Forms.ContainerControl" ManuallyRouted="true" FixedFromPoint="true" FixedToPoint="true">
+      <Path>
+        <Point X="39.75" Y="27.25" />
+        <Point X="39.75" Y="26.875" />
+        <Point X="35.438" Y="26.875" />
+        <Point X="35.438" Y="27.5" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier />
+  </Class>
+  <Class Name="System.Windows.Forms.ContainerControl">
+    <Position X="38.25" Y="27.25" Width="4.5" />
+    <TypeIdentifier />
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="SistemaAsistencia.Vista.PrimerUsuario.FrmPrimerUsuario">
+    <Position X="38.5" Y="19.75" Width="5" />
+    <InheritanceLine Type="MaterialSkin.Controls.MaterialForm" ManuallyRouted="true" FixedFromPoint="true">
+      <Path>
+        <Point X="28.438" Y="12.771" />
+        <Point X="28.438" Y="19.141" />
+        <Point X="41" Y="19.141" />
+        <Point X="41" Y="19.75" />
+      </Path>
+    </InheritanceLine>
+    <TypeIdentifier>
+      <HashCode>AAwAAAAAACAABAAAAACAAAACAQAgAEAKAAQAAAAAAAQ=</HashCode>
+      <FileName>Vista\PrimerUsuario\FrmPrimerUsuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
